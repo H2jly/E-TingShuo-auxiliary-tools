@@ -1,4 +1,7 @@
-现在我们
-在原版https://github.com/laststudio/Fuck_ets100   做出的改版fe  
+该软件仅供个人探索使用
+禁止在考试等场景使用
+
+在原版
+https://github.com/laststudio/Fuck_ets100   做出的改版fe  
 有自动完成声音克隆等功能
 通过直接登录账号来进行辅助完成作业第一次登录账号需要登录两次才能登录完成
